@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.0.0](https://github.com/joke/zim-kubectl/compare/v1.2.1...v2.0.0) (2026-12-23)
+
+
+### ⚠ BREAKING CHANGES
+
+* the module now loads only if the tool is on PATH when the shell starts. Setups that rely on asdf with direnv, without asdf shims on PATH, no longer get completions or init scripts.
+
+### Features
+
+* remove the asdf fallback ([620de31](https://github.com/joke/zim-kubectl/commit/620de31ed643189d31da31d71c0575cd9874a82d))
+
+
+### Bug Fixes
+
+* correct the kubectl aliases and their documentation ([9869e85](https://github.com/joke/zim-kubectl/commit/9869e85d7444a42de4954430616e8e31be8c42c7))
+* regenerate cached files reliably ([40647be](https://github.com/joke/zim-kubectl/commit/40647be7ccfa5c0484b1f0d1457739b2ee2517f2))
+* skip dotfiles in the zsh hooks ([6b28ceb](https://github.com/joke/zim-kubectl/commit/6b28ceba455813060ff3c9930edc273ca80caa38))
+
 ## [1.2.1](https://github.com/joke/zim-kubectl/compare/v1.2.0...v1.2.1) (2023-03-12)
 
 
