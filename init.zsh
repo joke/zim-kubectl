@@ -66,7 +66,7 @@
   # describe
   alias "${kprefix}d"='kubectl describe'
   alias "${kprefix}dk"='kubectl describe -k'
-  alias "${kprefix}dl"='kubectl describe -f'
+  alias "${kprefix}df"='kubectl describe -f'
   alias "${kprefix}dl"='kubectl describe -l'
 
   # config

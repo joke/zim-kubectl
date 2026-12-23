@@ -51,7 +51,7 @@ kgpdby   kubectl get poddisruptionbudget -o yaml
 
 |Command Group|Alias|Command|
 |--|--|--|
-||`k`|kubectl`|
+||`k`|`kubectl`|
 |__get__|`kg`|`kubectl get`|
 ||`kgf`|`kubectl get -f`|
 ||`kgk`|`kubectl get -k`|
@@ -69,7 +69,7 @@ kgpdby   kubectl get poddisruptionbudget -o yaml
 ||`kdell`|`kubectl delete -l`|
 |__describe__|`kd`|`kubectl describe`|
 ||`kdk`|`kubectl describe -k`|
-||`kdl`|`kubectl describe -f`|
+||`kdf`|`kubectl describe -f`|
 ||`kdl`|`kubectl describe -l`|
 |__config__|`kccc`|`kubectl config current-context`|
 ||`kcdc`|`kubectl config delete-context`|
@@ -119,6 +119,7 @@ Resource specific aliases are generated based on these abbreviations:
 |__cr__|clusterrole|
 |__crb__|clusterrolebinding|
 |__dep__|deployment|
+|__ds__|daemonset|
 |__deploy__|deployment|
 |__hpa__|horizontalpodautoscaler|
 |__ing__|ingress|
@@ -148,15 +149,15 @@ Resource specific aliases are generated based on these abbreviations:
 ||`kecr`|`kubectl edit clusterrole`|
 ||`kecrl`|`kubectl edit clusterrole -l`|
 ||`kdelcr`|`kubectl delete clusterrole`|
-|__clusterrolebinding: `crb`__|`kdcrb`|`kubectl describe clusterrole`|
-||`kgcrb`|`kubectl get clusterrole`|
-||`kgcrbl`|`kubectl get clusterrole -l`|
-||`kgcrbw`|`kubectl get clusterrole -o wide`|
-||`kgcrbwa`|`kubectl get clusterrole --watch`|
-||`kgcrby`|`kubectl get clusterrole -o yaml`|
-||`kecrb`|`kubectl edit clusterrole`|
-||`kecrbl`|`kubectl edit clusterrole -l`|
-||`kdelcrb`|`kubectl delete clusterrole`|
+|__clusterrolebinding: `crb`__|`kdcrb`|`kubectl describe clusterrolebinding`|
+||`kgcrb`|`kubectl get clusterrolebinding`|
+||`kgcrbl`|`kubectl get clusterrolebinding -l`|
+||`kgcrbw`|`kubectl get clusterrolebinding -o wide`|
+||`kgcrbwa`|`kubectl get clusterrolebinding --watch`|
+||`kgcrby`|`kubectl get clusterrolebinding -o yaml`|
+||`kecrb`|`kubectl edit clusterrolebinding`|
+||`kecrbl`|`kubectl edit clusterrolebinding -l`|
+||`kdelcrb`|`kubectl delete clusterrolebinding`|
 |__configmap: `cm`__|`kdcm`|`kubectl describe configmap`|
 ||`kgcm`|`kubectl get configmap`|
 ||`kgcml`|`kubectl get configmap -l`|
@@ -346,20 +347,20 @@ Resource specific aliases are generated based on these abbreviations:
 ||`kesvc`|`kubectl edit service`|
 ||`kesvcl`|`kubectl edit service -l`|
 ||`kdelsvc`|`kubectl delete service`|
-|__scale cronjob: `cj`__|`kccj`|`kubectl create cronjob`|
-|__scale configmap: `cm`__|`kccm`|`kubectl create configmap`|
-|__scale clusterrole: `cr`__|`kccr`|`kubectl create clusterrole`|
-|__scale clusterrolebinding: `crb`__|`kccrb`|`kubectl create clusterrolebinding`|
-|__scale deployment: `dep`__|`kcdep`|`kubectl create deployment`|
-|__scale deployment: `deploy`__|`kcdep`|`kubectl create deployment`|
-|__scale ingress: `ing`__|`kcing`|`kubectl create ingress`|
-|__scale job: `j`__|`kcj`|`kubectl create job`|
-|__scale namespace: `ns`__|`kcns`|`kubectl create namespace`|
-|__scale priorityclass: `pc`__|`kcpc`|`kubectl create priorityclass`|
-|__scale poddisruptionbudget: `pdb`__|`kcpdb`|`kubectl create poddisruptionbudget`|
-|__scale serviceaccount: `sa`__|`kcsa`|`kubectl create serviceaccount`|
-|__scale secret: `sec`__|`kcsec`|`kubectl create secret`|
-|__scale service: `svc`__|`kcsvc`|`kubectl create service`|
+|__create cronjob: `cj`__|`kccj`|`kubectl create cronjob`|
+|__create configmap: `cm`__|`kccm`|`kubectl create configmap`|
+|__create clusterrole: `cr`__|`kccr`|`kubectl create clusterrole`|
+|__create clusterrolebinding: `crb`__|`kccrb`|`kubectl create clusterrolebinding`|
+|__create deployment: `dep`__|`kcdep`|`kubectl create deployment`|
+|__create deployment: `deploy`__|`kcdeploy`|`kubectl create deployment`|
+|__create ingress: `ing`__|`kcing`|`kubectl create ingress`|
+|__create job: `j`__|`kcj`|`kubectl create job`|
+|__create namespace: `ns`__|`kcns`|`kubectl create namespace`|
+|__create priorityclass: `pc`__|`kcpc`|`kubectl create priorityclass`|
+|__create poddisruptionbudget: `pdb`__|`kcpdb`|`kubectl create poddisruptionbudget`|
+|__create serviceaccount: `sa`__|`kcsa`|`kubectl create serviceaccount`|
+|__create secret: `sec`__|`kcsec`|`kubectl create secret`|
+|__create service: `svc`__|`kcsvc`|`kubectl create service`|
 |__rollout * deployment: `dep`__|`krhdep`|`kubectl rollout history deployment`|
 ||`krpdep`|`kubectl rollout pause deployment`|
 ||`krrdep`|`kubectl rollout restart deployment`|
