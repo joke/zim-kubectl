@@ -1,7 +1,6 @@
-((${+commands[kubectl]} || ${+commands[asdf]} && ${+functions[_direnv_hook]})) && () {
+((${+commands[kubectl]})) && () {
 
-  local command=${commands[kubectl]:-"$(${commands[asdf]} which kubectl 2>/dev/null)"}
-  [[ -z $command ]] && return 1
+  local command=${commands[kubectl]}
 
   local compfile=$1/functions/_kubectl
   if [[ ! -e $compfile || $compfile -ot $command ]]; then
