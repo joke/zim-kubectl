@@ -1,0 +1,13 @@
+name: test
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    uses: joke/workflows/.github/workflows/zsh-test.yml@v1.3.0
